@@ -1,1 +1,1 @@
-Programa que traduce una cadena de letras en arte Ascii
+i
